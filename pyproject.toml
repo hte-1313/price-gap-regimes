@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "price-gap-regimes"
+version = "0.1.0"
+description = "Bayesian research toolkit for testing whether price gaps are real and identifying market and capital regimes."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Sujay Rao" }]
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.1.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.urls]
+Repository = "https://github.com/hte-1313/price-gap-regimes"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = ["-ra", "--strict-markers", "--strict-config"]
+xfail_strict = true
