@@ -68,3 +68,7 @@ Each row was simulated with 4,500 days of prices that have fat tails and changin
 ## Changes
 
 Any change is listed here with its date and reason. Results from before the change keep the old marks.
+
+| Date | Change | Reason |
+|---|---|---|
+| 30 December 2026 | A gap that stood still for more than 20% of weeks is rejected | The snap-back test cannot measure it. No futures prices had been tested when this was added |
